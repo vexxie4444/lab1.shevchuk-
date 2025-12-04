@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #dce4e4;
+  color: #313332;
+}
+
+header {
+  background: #313332;
+  color: #8ceeeb;
+  text-align: center;
+  padding: 20px 20px;
+}
+
+.back-btn {
+  margin: 20px;
+}
+
+.back-btn a {
+  color: #9f3740;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+section, article {
+  width: 100%;
+  margin: 20px auto;
+}
+
+h2, h3, h4, p {
+  line-height: 1.6;
+  padding: 0 2px;
+}
+
+footer {
+  text-align: center;
+  padding: 100px;
+  background: #313332;
+  color: #8ceeeb;
+  margin-top: 30px;
+}
+
+/*== адаптація ==*/
+@media (max-width: 768px) {
+  .back-btn {
+    top: 14px;
+    left: 14px;
+  }
+
+  .back-btn a {
+    padding: 0rem 1.1rem;
+    font-size: 0.9rem;
+  }
+}

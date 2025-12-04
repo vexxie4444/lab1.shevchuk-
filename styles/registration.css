@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #bec4c4;
+}
+
+h1 {
+  color:#9f3740
+}
+
+ /*== кнопка назад ==*/
+.back-btn {
+    margin: 20px;
+}
+
+.back-btn a {
+    text-decoration: none;
+    background: #9f3740;
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: #8ceeeb;
+}
+ 
+ /*==form==*/
+form {
+    max-width: 320px;
+    margin: 40px auto;
+    background:#313332;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    font-size: 14px;
+    color:#8ceeeb;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 95%;
+    padding: 6px;
+    margin-top: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+  
+}
+
+ /*== кнопки ==*/
+ 
+.btns {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.btns input {
+    padding: 8px 12px;
+    background: #8ceeeb;
+    color: #9f3740;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    
+}
+ /*== кнопка нагору ==*/
+
+.scroll-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20p;
+    background: #9f3740;
+    padding: 10px 12px;
+    text-decoration: none;
+    border-radius: 6px;
+    color:#8ceeeb
+}
+
+ /*== адаптація==*/
+ 
+@media (max-width: 768px) {
+   .back-btn {
+     top: 14px;
+     left: 14px;
+   }
+   
+   .back-btn a {
+     padding: 0.rem 1.1rem;
+     font-size: 0.9rem
+   }
+}

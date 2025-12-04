@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.4;
+  background: #dbe2e2;
+}
+
+/*== Навігація ==*/
+nav {
+  display: flex;
+  justify-content: space-between;
+  background: #313332;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.nav-center {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #8ceeeb;
+  font-size: 15px;
+  font-weight: bold;
+  
+}
+
+/*== пошук ==*/
+.search-box {
+  display: flex;
+  padding: 5px;
+}
+
+/*== картинки ==*/
+img {
+  max-width: 20%;
+  height: auto;
+  margin: 10px 0;
+}
+
+/*== списки ==*/
+ul { margin-left: 20px; }
+
+/*== модальне вікно ==*/
+.modal {
+  display: none;
+  position: fixed;
+  background: #ffff;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  padding: 6px 10px;
+}
+
+/*== адаптація ==*/
+@media (max-width: 768px) {
+  .back-btn {
+    top: 14px;
+    left: 14px;
+  }
+
+  .back-btn a {
+    padding: 0.7rem 1.1rem;
+    font-size: 0.9rem;
+  }
+}
